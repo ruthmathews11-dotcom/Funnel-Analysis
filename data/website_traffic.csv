@@ -1,0 +1,73 @@
+Date,Channel,Sessions,Users,Landing_Page,Conversions
+2025-01-01,Paid Search,15106,13642,/resources,1117
+2025-01-01,Organic Search,9014,7548,/resources,640
+2025-01-01,LinkedIn,21262,15293,/pricing,1051
+2025-01-01,Email,14981,12249,/pricing,1323
+2025-01-01,Referral,12636,9864,/product,740
+2025-01-01,Webinar,13514,10711,/product,979
+2025-02-01,Paid Search,22645,16132,/resources,1851
+2025-02-01,Organic Search,9312,8651,/demo,412
+2025-02-01,LinkedIn,4262,3492,/blog,124
+2025-02-01,Email,14297,10492,/product,629
+2025-02-01,Referral,21863,15646,/blog,847
+2025-02-01,Webinar,10615,8439,/product,178
+2025-03-01,Paid Search,17085,13269,/product,1520
+2025-03-01,Organic Search,5881,4245,/blog,301
+2025-03-01,LinkedIn,21797,18243,/product,1293
+2025-03-01,Email,17581,15864,/demo,864
+2025-03-01,Referral,18288,15968,/demo,497
+2025-03-01,Webinar,12360,9528,/product,187
+2025-04-01,Paid Search,14521,12656,/resources,940
+2025-04-01,Organic Search,27424,20875,/pricing,2107
+2025-04-01,LinkedIn,4644,3797,/demo,288
+2025-04-01,Email,18217,15313,/demo,1523
+2025-04-01,Referral,27555,24837,/product,2236
+2025-04-01,Webinar,24386,22916,/product,979
+2025-05-01,Paid Search,8398,7142,/product,338
+2025-05-01,Organic Search,21406,16049,/blog,820
+2025-05-01,LinkedIn,26734,23149,/resources,432
+2025-05-01,Email,26732,23051,/demo,1808
+2025-05-01,Referral,7454,6810,/blog,206
+2025-05-01,Webinar,6028,5586,/pricing,282
+2025-06-01,Paid Search,17932,13122,/product,794
+2025-06-01,Organic Search,19550,14979,/resources,485
+2025-06-01,LinkedIn,26686,19506,/blog,695
+2025-06-01,Email,27359,19936,/blog,1026
+2025-06-01,Referral,11387,9355,/demo,902
+2025-06-01,Webinar,16578,14338,/pricing,556
+2025-07-01,Paid Search,3594,2600,/product,280
+2025-07-01,Organic Search,11103,7940,/product,482
+2025-07-01,LinkedIn,14878,10733,/blog,1215
+2025-07-01,Email,19307,14355,/pricing,1302
+2025-07-01,Referral,24784,21098,/demo,1198
+2025-07-01,Webinar,20368,19119,/demo,1364
+2025-08-01,Paid Search,11284,10436,/pricing,715
+2025-08-01,Organic Search,9076,7106,/resources,171
+2025-08-01,LinkedIn,16738,14116,/product,1087
+2025-08-01,Email,20567,15657,/resources,707
+2025-08-01,Referral,7502,5483,/demo,304
+2025-08-01,Webinar,4801,3598,/pricing,262
+2025-09-01,Paid Search,16102,14518,/blog,902
+2025-09-01,Organic Search,5945,4566,/demo,186
+2025-09-01,LinkedIn,10624,8864,/blog,934
+2025-09-01,Email,22052,17936,/pricing,734
+2025-09-01,Referral,9848,8592,/blog,196
+2025-09-01,Webinar,5501,3949,/blog,199
+2025-10-01,Paid Search,8367,6208,/demo,438
+2025-10-01,Organic Search,3811,2759,/blog,222
+2025-10-01,LinkedIn,25459,22343,/resources,1175
+2025-10-01,Email,27634,23418,/resources,1887
+2025-10-01,Referral,10208,8917,/demo,579
+2025-10-01,Webinar,21664,19682,/demo,1184
+2025-11-01,Paid Search,5381,4766,/product,283
+2025-11-01,Organic Search,17167,14708,/product,1025
+2025-11-01,LinkedIn,17631,12944,/product,1419
+2025-11-01,Email,11210,9815,/resources,640
+2025-11-01,Referral,7447,5611,/blog,269
+2025-11-01,Webinar,4177,3951,/pricing,70
+2025-12-01,Paid Search,10162,7804,/blog,654
+2025-12-01,Organic Search,13604,10479,/resources,1188
+2025-12-01,LinkedIn,27961,24286,/resources,2191
+2025-12-01,Email,21746,15383,/blog,1623
+2025-12-01,Referral,8985,7860,/resources,689
+2025-12-01,Webinar,15080,13635,/pricing,1179

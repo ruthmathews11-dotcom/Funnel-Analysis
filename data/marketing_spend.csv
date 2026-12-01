@@ -1,0 +1,193 @@
+Date,Channel,Campaign,Spend,Impressions,Clicks
+2025-01-01,Paid Search,Google Search - CRM Software,6828.43,33927,2935
+2025-01-01,Paid Search,Google Search - Automation,5708.36,146364,1074
+2025-01-01,Paid Search,Brand Search,14059.53,163588,6702
+2025-01-01,Organic Search,SEO - CRM Guides,7534.51,82261,8625
+2025-01-01,Organic Search,SEO - Growth Articles,14426.55,66468,6919
+2025-01-01,Organic Search,Product Landing Pages,17652.17,158868,3654
+2025-01-01,LinkedIn,LinkedIn - SaaS Decision Makers,5911.31,66809,6081
+2025-01-01,LinkedIn,LinkedIn - Retargeting,15642.19,129193,737
+2025-01-01,LinkedIn,LinkedIn - Lead Gen,16141.16,96711,2596
+2025-01-01,Email,Newsletter - November,6303.72,179989,3506
+2025-01-01,Email,Product Nurture,4109.96,84907,5865
+2025-01-01,Email,Reactivation,8719.16,162362,6244
+2025-01-01,Referral,Partner Referral,13256.05,152362,3798
+2025-01-01,Referral,Customer Referral,6042.33,110349,3121
+2025-01-01,Webinar,SaaS Growth Webinar,5241.31,139523,2903
+2025-01-01,Webinar,RevOps Masterclass,13373.77,44864,6892
+2025-02-01,Paid Search,Google Search - CRM Software,11736.74,60986,6316
+2025-02-01,Paid Search,Google Search - Automation,5981.68,131756,8340
+2025-02-01,Paid Search,Brand Search,10513.62,23458,4704
+2025-02-01,Organic Search,SEO - CRM Guides,9362.54,137257,2925
+2025-02-01,Organic Search,SEO - Growth Articles,3371.06,25095,2746
+2025-02-01,Organic Search,Product Landing Pages,7461.2,91570,5554
+2025-02-01,LinkedIn,LinkedIn - SaaS Decision Makers,16392.08,116262,2573
+2025-02-01,LinkedIn,LinkedIn - Retargeting,16479.37,179230,6943
+2025-02-01,LinkedIn,LinkedIn - Lead Gen,7198.09,61041,2007
+2025-02-01,Email,Newsletter - November,8562.75,121124,7098
+2025-02-01,Email,Product Nurture,11049.5,20105,6088
+2025-02-01,Email,Reactivation,8341.79,72340,903
+2025-02-01,Referral,Partner Referral,15477.89,16304,1056
+2025-02-01,Referral,Customer Referral,5828.17,158161,2543
+2025-02-01,Webinar,SaaS Growth Webinar,4599.33,33402,861
+2025-02-01,Webinar,RevOps Masterclass,16202.3,128575,777
+2025-03-01,Paid Search,Google Search - CRM Software,3896.09,115768,4519
+2025-03-01,Paid Search,Google Search - Automation,7044.54,67275,2154
+2025-03-01,Paid Search,Brand Search,4266.91,18605,5716
+2025-03-01,Organic Search,SEO - CRM Guides,7446.37,70095,8589
+2025-03-01,Organic Search,SEO - Growth Articles,5926.87,121321,1152
+2025-03-01,Organic Search,Product Landing Pages,6154.4,149744,6162
+2025-03-01,LinkedIn,LinkedIn - SaaS Decision Makers,14011.96,40479,1974
+2025-03-01,LinkedIn,LinkedIn - Retargeting,10441.99,38009,7785
+2025-03-01,LinkedIn,LinkedIn - Lead Gen,13149.63,110655,7996
+2025-03-01,Email,Newsletter - November,4968.51,175010,8008
+2025-03-01,Email,Product Nurture,12242.24,57891,6290
+2025-03-01,Email,Reactivation,15162.81,82793,8071
+2025-03-01,Referral,Partner Referral,17943.7,16941,4842
+2025-03-01,Referral,Customer Referral,10429.79,135338,972
+2025-03-01,Webinar,SaaS Growth Webinar,12816.21,80283,2532
+2025-03-01,Webinar,RevOps Masterclass,3688.21,62764,439
+2025-04-01,Paid Search,Google Search - CRM Software,12551.76,85200,3148
+2025-04-01,Paid Search,Google Search - Automation,8326.84,115040,3079
+2025-04-01,Paid Search,Brand Search,17820.33,143195,7514
+2025-04-01,Organic Search,SEO - CRM Guides,13272.7,42659,7533
+2025-04-01,Organic Search,SEO - Growth Articles,5606.63,138502,3867
+2025-04-01,Organic Search,Product Landing Pages,10816.15,61119,1658
+2025-04-01,LinkedIn,LinkedIn - SaaS Decision Makers,12902.74,163008,671
+2025-04-01,LinkedIn,LinkedIn - Retargeting,17445.45,179531,1849
+2025-04-01,LinkedIn,LinkedIn - Lead Gen,14613.49,86116,4967
+2025-04-01,Email,Newsletter - November,15698.31,68806,3309
+2025-04-01,Email,Product Nurture,7120.83,75480,1338
+2025-04-01,Email,Reactivation,17886.68,159897,4428
+2025-04-01,Referral,Partner Referral,7037.36,82302,1264
+2025-04-01,Referral,Customer Referral,10634.14,44346,6544
+2025-04-01,Webinar,SaaS Growth Webinar,9547.65,21505,3842
+2025-04-01,Webinar,RevOps Masterclass,16921.77,68360,2221
+2025-05-01,Paid Search,Google Search - CRM Software,7060.35,39098,5995
+2025-05-01,Paid Search,Google Search - Automation,17157.51,159123,3095
+2025-05-01,Paid Search,Brand Search,17836.64,80387,1146
+2025-05-01,Organic Search,SEO - CRM Guides,10591.06,33352,7423
+2025-05-01,Organic Search,SEO - Growth Articles,7794.95,99527,1966
+2025-05-01,Organic Search,Product Landing Pages,9570.52,93428,4669
+2025-05-01,LinkedIn,LinkedIn - SaaS Decision Makers,7938.88,93672,7253
+2025-05-01,LinkedIn,LinkedIn - Retargeting,5430.1,97835,7609
+2025-05-01,LinkedIn,LinkedIn - Lead Gen,13374.14,107424,7423
+2025-05-01,Email,Newsletter - November,6440.99,25052,4187
+2025-05-01,Email,Product Nurture,14813.33,93182,4833
+2025-05-01,Email,Reactivation,7004.28,34913,4443
+2025-05-01,Referral,Partner Referral,4040.02,165247,490
+2025-05-01,Referral,Customer Referral,3260.62,90427,5702
+2025-05-01,Webinar,SaaS Growth Webinar,10136.24,61283,4266
+2025-05-01,Webinar,RevOps Masterclass,17773.39,70639,3356
+2025-06-01,Paid Search,Google Search - CRM Software,8866.55,85636,7771
+2025-06-01,Paid Search,Google Search - Automation,13607.23,20195,5189
+2025-06-01,Paid Search,Brand Search,3305.6,71230,668
+2025-06-01,Organic Search,SEO - CRM Guides,17388.9,45269,5113
+2025-06-01,Organic Search,SEO - Growth Articles,3442.29,97177,6533
+2025-06-01,Organic Search,Product Landing Pages,11285.28,157413,1345
+2025-06-01,LinkedIn,LinkedIn - SaaS Decision Makers,17777.86,54120,5692
+2025-06-01,LinkedIn,LinkedIn - Retargeting,15358.42,133700,2512
+2025-06-01,LinkedIn,LinkedIn - Lead Gen,12674.85,17428,3188
+2025-06-01,Email,Newsletter - November,13740.64,109360,605
+2025-06-01,Email,Product Nurture,9988.75,43720,1450
+2025-06-01,Email,Reactivation,13911.16,170943,5833
+2025-06-01,Referral,Partner Referral,17884.43,131718,4308
+2025-06-01,Referral,Customer Referral,6137.52,20025,3043
+2025-06-01,Webinar,SaaS Growth Webinar,3971.73,82211,6116
+2025-06-01,Webinar,RevOps Masterclass,4177.46,66410,2771
+2025-07-01,Paid Search,Google Search - CRM Software,5459.8,136165,827
+2025-07-01,Paid Search,Google Search - Automation,10504.96,97639,1117
+2025-07-01,Paid Search,Brand Search,14760.49,72570,8019
+2025-07-01,Organic Search,SEO - CRM Guides,15040.19,179894,7875
+2025-07-01,Organic Search,SEO - Growth Articles,4142.15,46839,689
+2025-07-01,Organic Search,Product Landing Pages,15093.05,77774,6212
+2025-07-01,LinkedIn,LinkedIn - SaaS Decision Makers,12997.47,104583,6774
+2025-07-01,LinkedIn,LinkedIn - Retargeting,5041.43,68703,7959
+2025-07-01,LinkedIn,LinkedIn - Lead Gen,3942.16,108876,6058
+2025-07-01,Email,Newsletter - November,13470.39,58193,8456
+2025-07-01,Email,Product Nurture,12575.53,86477,7583
+2025-07-01,Email,Reactivation,14005.98,62537,3537
+2025-07-01,Referral,Partner Referral,9412.12,28192,3300
+2025-07-01,Referral,Customer Referral,12270.04,74418,1760
+2025-07-01,Webinar,SaaS Growth Webinar,15675.71,139275,4788
+2025-07-01,Webinar,RevOps Masterclass,6290.99,151754,8516
+2025-08-01,Paid Search,Google Search - CRM Software,16447.87,76418,4773
+2025-08-01,Paid Search,Google Search - Automation,3603.55,71281,6337
+2025-08-01,Paid Search,Brand Search,7828.85,76139,3418
+2025-08-01,Organic Search,SEO - CRM Guides,14976.52,102858,515
+2025-08-01,Organic Search,SEO - Growth Articles,9002.63,161254,5123
+2025-08-01,Organic Search,Product Landing Pages,12840.1,117375,6635
+2025-08-01,LinkedIn,LinkedIn - SaaS Decision Makers,12651.95,35036,3357
+2025-08-01,LinkedIn,LinkedIn - Retargeting,7951.89,76158,1121
+2025-08-01,LinkedIn,LinkedIn - Lead Gen,3314.19,57028,6384
+2025-08-01,Email,Newsletter - November,16029.79,108370,7174
+2025-08-01,Email,Product Nurture,4488.7,70175,3803
+2025-08-01,Email,Reactivation,8876.05,17362,8474
+2025-08-01,Referral,Partner Referral,3357.94,17260,7847
+2025-08-01,Referral,Customer Referral,10336.24,56510,2608
+2025-08-01,Webinar,SaaS Growth Webinar,6931.98,49685,7920
+2025-08-01,Webinar,RevOps Masterclass,15113.02,54604,4312
+2025-09-01,Paid Search,Google Search - CRM Software,11292.82,140788,5000
+2025-09-01,Paid Search,Google Search - Automation,3630.11,82602,4811
+2025-09-01,Paid Search,Brand Search,10909.07,57219,1534
+2025-09-01,Organic Search,SEO - CRM Guides,14093.52,38065,7584
+2025-09-01,Organic Search,SEO - Growth Articles,5136.99,44979,2543
+2025-09-01,Organic Search,Product Landing Pages,9494.19,18330,6773
+2025-09-01,LinkedIn,LinkedIn - SaaS Decision Makers,14765.59,26378,4982
+2025-09-01,LinkedIn,LinkedIn - Retargeting,7324.97,142427,5999
+2025-09-01,LinkedIn,LinkedIn - Lead Gen,9830.09,156534,5316
+2025-09-01,Email,Newsletter - November,13526.18,32514,5203
+2025-09-01,Email,Product Nurture,5615.49,141202,3649
+2025-09-01,Email,Reactivation,9284.06,43303,8517
+2025-09-01,Referral,Partner Referral,4928.19,30934,1298
+2025-09-01,Referral,Customer Referral,12628.81,127508,6211
+2025-09-01,Webinar,SaaS Growth Webinar,5964.45,175126,8527
+2025-09-01,Webinar,RevOps Masterclass,10425.92,89230,8452
+2025-10-01,Paid Search,Google Search - CRM Software,15059.87,83919,5412
+2025-10-01,Paid Search,Google Search - Automation,9754.47,78448,8251
+2025-10-01,Paid Search,Brand Search,5090.06,32949,8426
+2025-10-01,Organic Search,SEO - CRM Guides,6662.91,49486,6209
+2025-10-01,Organic Search,SEO - Growth Articles,3159.11,95860,8840
+2025-10-01,Organic Search,Product Landing Pages,15946.64,116575,1530
+2025-10-01,LinkedIn,LinkedIn - SaaS Decision Makers,4731.74,140430,6451
+2025-10-01,LinkedIn,LinkedIn - Retargeting,10955.05,174035,7688
+2025-10-01,LinkedIn,LinkedIn - Lead Gen,7502.87,148691,2351
+2025-10-01,Email,Newsletter - November,4939.59,63801,1411
+2025-10-01,Email,Product Nurture,15111.64,42935,1878
+2025-10-01,Email,Reactivation,5787.79,60473,1776
+2025-10-01,Referral,Partner Referral,9653.08,138926,2448
+2025-10-01,Referral,Customer Referral,17190.58,172120,6418
+2025-10-01,Webinar,SaaS Growth Webinar,5383.79,127626,3213
+2025-10-01,Webinar,RevOps Masterclass,16520.65,120023,1717
+2025-11-01,Paid Search,Google Search - CRM Software,8515.15,98162,4297
+2025-11-01,Paid Search,Google Search - Automation,12964.89,177755,8938
+2025-11-01,Paid Search,Brand Search,10132.68,16591,6490
+2025-11-01,Organic Search,SEO - CRM Guides,10176.67,116064,6008
+2025-11-01,Organic Search,SEO - Growth Articles,15223.63,74149,8692
+2025-11-01,Organic Search,Product Landing Pages,16897.95,146502,1278
+2025-11-01,LinkedIn,LinkedIn - SaaS Decision Makers,15312.49,66619,4362
+2025-11-01,LinkedIn,LinkedIn - Retargeting,5817.76,72003,5611
+2025-11-01,LinkedIn,LinkedIn - Lead Gen,11004.91,106770,5411
+2025-11-01,Email,Newsletter - November,17000.39,162539,1126
+2025-11-01,Email,Product Nurture,8599.63,93140,8589
+2025-11-01,Email,Reactivation,14376.51,90564,7276
+2025-11-01,Referral,Partner Referral,7556.14,18987,6942
+2025-11-01,Referral,Customer Referral,3834.48,31646,589
+2025-11-01,Webinar,SaaS Growth Webinar,10533.26,175254,1711
+2025-11-01,Webinar,RevOps Masterclass,17666.55,109239,1559
+2025-12-01,Paid Search,Google Search - CRM Software,5691.33,149839,5560
+2025-12-01,Paid Search,Google Search - Automation,15968.26,155023,2467
+2025-12-01,Paid Search,Brand Search,11087.16,72657,8910
+2025-12-01,Organic Search,SEO - CRM Guides,5206.07,77432,6391
+2025-12-01,Organic Search,SEO - Growth Articles,7562.28,138700,7147
+2025-12-01,Organic Search,Product Landing Pages,7073.18,74838,2607
+2025-12-01,LinkedIn,LinkedIn - SaaS Decision Makers,14111.61,160606,4261
+2025-12-01,LinkedIn,LinkedIn - Retargeting,7785.52,67959,7192
+2025-12-01,LinkedIn,LinkedIn - Lead Gen,15499.54,39320,2552
+2025-12-01,Email,Newsletter - November,11273.06,79455,448
+2025-12-01,Email,Product Nurture,6501.81,71153,8292
+2025-12-01,Email,Reactivation,3513.88,48561,4951
+2025-12-01,Referral,Partner Referral,17553.3,44378,3067
+2025-12-01,Referral,Customer Referral,14105.96,21528,2353
+2025-12-01,Webinar,SaaS Growth Webinar,14672.45,160227,2521
+2025-12-01,Webinar,RevOps Masterclass,7900.86,15018,4223
