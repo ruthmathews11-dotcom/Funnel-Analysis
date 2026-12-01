@@ -1,7 +1,7 @@
 # Dashboard screenshots for the Marketing Funnel Analysis project
 
 ## 1. Marketing Overview
-![Marketing Overview](screenshots/marketing_overview.png)
+![Marketing Overview](screenshots/Marketing Overview.png)
 
 ## 2. Funnel Analysis
 ![Funnel Analysis](screenshots/funnel_analysis.png)
